@@ -40,6 +40,8 @@ Recebimento da compra no endereço escolhido;
 Confirmação do recebimento;
 Comentário sobre o produto, qualidade e recebimento;
 Envio de feedback do software.
+
+
 Alex Guimarães Ribeiro Rgm:38099730
 
 Brenda Oliveira Cavalcanti 38690748
