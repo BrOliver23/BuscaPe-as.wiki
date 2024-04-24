@@ -20,5 +20,5 @@ Como um usuário, quero receber atualizações relevantes sobre as peças que es
 # REQUISITOS FUNCIONAIS
 
 |Software Buscapeças/ Avaliações de usuário|
-|--||----|
+|------------------------------------------|
 
