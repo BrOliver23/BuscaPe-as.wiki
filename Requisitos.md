@@ -40,5 +40,11 @@
 ### Privacidade
 >UNF-x O aplicativo deve garantir que todas as informações pessoais dos usuários sejam coletadas e utilizadas de acordo com as leis de proteção de dados vigentes.<br />
 
+### Desempenho
+>UNF-x O aplicativo deve carregar a página de comparação de preços em menos de 3 segundos.<br />
+>UNF-x O aplicativo deve ser constantemente atualizado.<br />
+
+
+
 
 
