@@ -17,3 +17,8 @@ UR-X Como um usuário, quero receber notificações sobre promoções e desconto
 
 Como um usuário, quero receber atualizações relevantes sobre as peças que estou comparando, para que eu possa aprender sobre o assunto de forma clara.
 
+# REQUISITOS FUNCIONAIS
+
+|Software Buscapeças/ Avaliações de usuário|
+|--||----|
+
