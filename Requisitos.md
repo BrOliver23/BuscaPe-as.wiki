@@ -11,27 +11,31 @@ facilidade de cuidar do mesmo.<br />
 
 ## Should have
 
->UR-x Como um usuário, quero ter acesso a avaliações de outros usuários sobre as peças, para que eu possa tomar decisões informadas com base na experiência de outros consumidores.<br />
->UR-x Como usuário, quero que seja compatível a dispositivos móveis, para
+>UR-5 Como um usuário, quero ter acesso a avaliações de outros usuários sobre as peças, para que eu possa tomar decisões informadas com base na experiência de outros consumidores.<br />
+>UR-6 Como usuário, quero que seja compatível a dispositivos móveis, para
 melhores chances de acessá-lo.<br />
->UR-x Como usuário, quero uma funcionalidade de comparação fácil de usar, permitindo que os usuários comparem várias peças lado a lado.<br />
->UR-x Como um usuário, quero ter acesso a feedback para que possa ler as experiências dos outros usuários com as peças e os vendedores.<br />
->UR-x Como usuário, quero poder filtrar os resultados por marca, modelo e ano do veículo para melhor uso do tempo.<br />
->UR-x Como usuário, quero ter a opção de escolher entre diferentes métodos de pagamento para melhor gerenciamento de financias.<br />
+>UR-7 Como usuário, quero uma funcionalidade de comparação fácil de usar, permitindo que os usuários comparem várias peças lado a lado.<br />
+>UR-8 Como um usuário, quero ter acesso a feedback para que possa ler as experiências dos outros usuários com as peças e os vendedores.<br />
+>UR-9 Como usuário, quero poder filtrar os resultados por marca, modelo e ano do veículo para melhor uso do tempo.<br />
+>UR-10 Como usuário, quero ter a opção de escolher entre diferentes métodos de pagamento para melhor gerenciamento de financias.<br />
 
 
 
 ## Could have
 
->UR-X Como um usuário, quero receber notificações sobre promoções e descontos, para que eu possa aproveitar oportunidades vantajosas no momento certo.<br />
->UR-x Como usuário, eu quero segurança do site, para me sentir confiante ao usá-lo.<br />
+>UR-11 Como um usuário, quero receber notificações sobre promoções e descontos, para que eu possa aproveitar oportunidades vantajosas no momento certo.<br />
+>UR-12 Como usuário, eu quero segurança do site, para me sentir confiante ao usá-lo.<br />
+>UR-13 Como usuário, quero quando precisar de suporte ou assistência técnica ter acesso a um chat ou canal de comunicação direta com especialistas em peças automotivas para sanar as minhas dúvidas.<br />
+>UR-14 Como usuário, quero ao finalizar uma compra, gostaria de receber um resumo detalhado do pedido e informações sobre o acompanhamento da entrega da peça para melhor organização.<br />
+
+
 
 ## Would have
 
->UR-X Como um usuário, quero receber atualizações relevantes sobre as peças que estou comparando, para que eu possa aprender sobre o assunto de forma clara.
->UR-4 Como usuário, eu quero uma comunidade, para ter melhor interação sobre
+>UR-15 Como um usuário, quero receber atualizações relevantes sobre as peças que estou comparando, para que eu possa aprender sobre o assunto de forma clara.
+>UR-16 Como usuário, eu quero uma comunidade, para ter melhor interação sobre
 usuários do site.<br />
->UR-X Como cliente frequente, desejo acumular pontos ou descontos especiais para compras futuras no aplicativo.<br />
+>UR-17 Como cliente frequente, desejo acumular pontos ou descontos especiais para compras futuras no aplicativo.<br />
 
 
 # REQUISITOS FUNCIONAIS
