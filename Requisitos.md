@@ -19,6 +19,17 @@
 
 # REQUISITOS FUNCIONAIS
 
-|Software Buscapeças/ Avaliações de usuário|
+|Software Buscapeças|
 |------------------------------------------|
+|UR-X||Avaliação de usuários|
+|Função|||
+|Descrição|||
+|Entradas|||
+|Origem|||
+|Saídas|||
+|Destino|||
+|Ação|||
+|Pré-condição|||
+|Pós-condição|||
+|Efeitos Colaterais|||
 
