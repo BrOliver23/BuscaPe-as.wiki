@@ -105,6 +105,4 @@ usuários do site.<br />
 
 # Matriz de Rastreabilidade
 
-|||UR-1|UR-2|UR-3|UR-4|UR-5|UR-6|UR-7|UR-8|UR-9|UR-10|UR-11|UR-12|UR-13|UR-14|UR-15|UR-16|
-|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|
 
