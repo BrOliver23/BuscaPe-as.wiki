@@ -77,32 +77,34 @@ usuários do site.<br />
 >UNF-4 A integração com APIs externas de fornecedores de peças automotivas deve ser segura e eficiente, garantindo a atualização constante dos dados.<br />
 
 ### Privacidade
->UNF-4 O aplicativo deve garantir que todas as informações pessoais dos usuários sejam coletadas e utilizadas de acordo com as leis de proteção de dados vigentes.<br />
->UNF-x O site deve estar em conformidade com as regulamentações locais e internacionais relacionadas a comércio eletrônico, proteção ao consumidor e direitos digitais.<br />
+>UNF-5 O aplicativo deve garantir que todas as informações pessoais dos usuários sejam coletadas e utilizadas de acordo com as leis de proteção de dados vigentes.<br />
+>UNF-6 O site deve estar em conformidade com as regulamentações locais e internacionais relacionadas a comércio eletrônico, proteção ao consumidor e direitos digitais.<br />
 
 
 ### Desempenho
->UNF-x O aplicativo deve carregar a página de comparação de preços em menos de 3 segundos.<br />
->UNF-x O aplicativo deve ser constantemente atualizado.<br />
+>UNF-7 O aplicativo deve carregar a página de comparação de preços em menos de 3 segundos.<br />
+>UNF-8 O aplicativo deve ser constantemente atualizado.<br />
 
 ### Usabilidade
->UNF-x O site deve ter uma comunidade, onde os usuários e entusiastas do assunto podem vir a se comunicar e acabar porassim se auxiliarem.<br />
->UNF-x O site deve ser desenvolvido de forma modular e com código limpo, facilitando a manutenção e a implementação de atualizações futuras.<br />
->UNF-x O aplicativo deve estar em conformidade com os padrões de SEO (Search Engine Optimization) para facilitar a descoberta e indexação por motores de busca.<br />
->UNF-x O sistema de recomendação de peças automotivas no site deve levar em consideração critérios como preço, qualidade e compatibilidade com o veículo do usuário.<br />
->UNF-16 O aplicativo deve oferecer opções de personalização da experiência do usuário, como temas, preferências de exibição e notificações.<br />
+>UNF-9 O site deve ter uma comunidade, onde os usuários e entusiastas do assunto podem vir a se comunicar e acabar porassim se auxiliarem.<br />
+>UNF-10 O site deve ser desenvolvido de forma modular e com código limpo, facilitando a manutenção e a implementação de atualizações futuras.<br />
+>UNF-11 O aplicativo deve estar em conformidade com os padrões de SEO (Search Engine Optimization) para facilitar a descoberta e indexação por motores de busca.<br />
+>UNF-12 O sistema de recomendação de peças automotivas no site deve levar em consideração critérios como preço, qualidade e compatibilidade com o veículo do usuário.<br />
+>UNF-13 O aplicativo deve oferecer opções de personalização da experiência do usuário, como temas, preferências de exibição e notificações.<br />
 
 
 ### Portabilidade
->UNF-x O site deve ser totalmente responsivo e otimizado para dispositivos móveis, garantindo uma experiência consistente e funcional em smartphones e tablets.<br />
->UNF-x O design e layout do aplicativo devem ser responsivos, adaptando-se automaticamente a diferentes tamanhos de tela e dispositivos móveis.<br />
+>UNF-14 O site deve ser totalmente responsivo e otimizado para dispositivos móveis, garantindo uma experiência consistente e funcional em smartphones e tablets.<br />
+>UNF-15 O design e layout do aplicativo devem ser responsivos, adaptando-se automaticamente a diferentes tamanhos de tela e dispositivos móveis.<br />
 
 
 ### Escalabilidade
->UNF-x  o site deve permitir escalabilidade fácil e eficiente para lidar com um aumento no número de usuários e volume de dados.<br />
+>UNF-16  o site deve permitir escalabilidade fácil e eficiente para lidar com um aumento no número de usuários e volume de dados.<br />
 
 
 
 # Matriz de Rastreabilidade
 
+|||UR-1|UR-2|UR-3|UR-4|UR-5|UR-6|UR-7|UR-8|UR-9|UR-10|UR-11|UR-12|UR-13|UR-14|UR-15|UR-16|
+|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|
 
