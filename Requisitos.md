@@ -22,7 +22,7 @@
 |Software Buscapeças|
 |------------------------------------------|
 |UR-X||Avaliação de usuários|
-|Função|||
+|Função||Registrar as experiências do usuário|
 |Descrição|||
 |Entradas|||
 |Origem|||
