@@ -3,23 +3,30 @@
 ## Must have
 
 >UR-1 Como um usuário, quero uma interface fácil de usar, com instruções claras sobre como comparar as peças, para que eu possa utilizar o aplicativo sem dificuldades.<br />
->UR-2 Como um profissional da área automotiva, quero poder acessar informações técnicas detalhadas sobre as peças, como especificações e compatibilidade, para que eu possa garantir a precisão e adequação das peças escolhidas.
+>UR-2 Como um profissional da área automotiva, quero poder acessar informações técnicas detalhadas sobre as peças, como especificações e compatibilidade, para que eu possa garantir a precisão e adequação das peças escolhidas.<br />
+>UR-3 Como funcionário, eu quero facilidade Manutenibilidade do site, para maior
+facilidade de cuidar do mesmo.<br />
 
 ## Should have
 
->UR-x Como um usuário, quero ter acesso a avaliações de outros usuários sobre as peças, para que eu possa tomar decisões informadas com base na experiência de outros consumidores.
+>UR-x Como um usuário, quero ter acesso a avaliações de outros usuários sobre as peças, para que eu possa tomar decisões informadas com base na experiência de outros consumidores.<br />
+>UR-x Como usuário, eu quero que seja compatível a dispositivos móveis, para
+melhores chances de acessá-lo.<br />
 
 ## Could have
 
->UR-X Como um usuário, quero receber notificações sobre promoções e descontos, para que eu possa aproveitar oportunidades vantajosas no momento certo.
+>UR-X Como um usuário, quero receber notificações sobre promoções e descontos, para que eu possa aproveitar oportunidades vantajosas no momento certo.<br />
+>UR-x Como usuário, eu quero Confiabilidade do site, para maior segurança.<br />
 
 ## Would have
 
 >UR-X Como um usuário, quero receber atualizações relevantes sobre as peças que estou comparando, para que eu possa aprender sobre o assunto de forma clara.
+>UR-4 Como usuário, eu quero uma comunidade, para ter melhor interação sobre
+usuários do site.<br />
 
 # REQUISITOS FUNCIONAIS
 
-| UQF-X | Avaliação de usuários |
+| UQF-1 | Avaliação de usuários |
 |------|-----------------------|
 | Função | Registrar as avaliações do usuário |
 |Descrição|Ao finalizar uma compra o usuário deve avaliar(0 á 5 estrelas) sua experiência com o sofware e a compra|
@@ -32,10 +39,26 @@
 |Pós-condição|Notificação com avaliação registrada|
 |Efeitos Colaterais|Avaliações podem influenciar as futuras decisões de compra do usuário e impactar na repetução do produto e do software|
 
+
+| UQF-2 | Cadastro para conta |
+|------|-----------------------|
+| Função | Cadastro de conta do site|
+|Descrição|Ocliente deverá realizar cadastro no site para melhor perfomance|
+|Entradas|Identificação do cliente, identificação da marca, modelo e ano do carro|
+|Origem|Registro de dados do cliente e do carro|
+|Saídas|Registro das necessidades do cliente|
+|Destino|Registro geral de conta do usuário|
+|Ação|O Cliente colocará suas informações no site|
+|Pré-condição|Colocar informações e clicar em salvar|
+|Pós-condição|Ter suas informações salvas no site|
+|Efeitos Colaterais|Nenhum|
+
+
 # REQUISITOS NÃO FUNCIONAIS
 
 ### Segurança
 >UNF-1 Todas as transações financeiras realizadas devem ser protegidas por criptografia.<br />
+>UNF-2 Os sistemas de backup e recuperação devem estar em vigor para minimizar o tempo de inatividade em caso de falhas inesperadas.<br />
 
 ### Privacidade
 >UNF-x O aplicativo deve garantir que todas as informações pessoais dos usuários sejam coletadas e utilizadas de acordo com as leis de proteção de dados vigentes.<br />
@@ -44,7 +67,14 @@
 >UNF-x O aplicativo deve carregar a página de comparação de preços em menos de 3 segundos.<br />
 >UNF-x O aplicativo deve ser constantemente atualizado.<br />
 
+### Usabilidade
+>UNF-x O site deve ter uma comunidade, onde os usuários e entusiastas do assunto podem vir a se comunicar e acabar porassim se auxiliarem.<br />
+>UNF-x O site deve ser desenvolvido de forma modular e com código limpo, facilitando a manutenção e a implementação de atualizações futuras.<br />
+
+### Portabilidade
+>UNF-x O site deve ser totalmente responsivo e otimizado para dispositivos móveis, garantindo uma experiência consistente e funcional em smartphones e tablets.<br />
 
 
+# Matriz de Rastreabilidade
 
 
