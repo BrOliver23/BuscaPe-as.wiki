@@ -73,9 +73,13 @@ usuários do site.<br />
 ### Segurança
 >UNF-1 Todas as transações financeiras realizadas devem ser protegidas por criptografia.<br />
 >UNF-2 Os sistemas de backup e recuperação devem estar em vigor para minimizar o tempo de inatividade em caso de falhas inesperadas.<br />
+>UNF-3 A política de uso aceitável do aplicativo deve estabelecer diretrizes claras sobre comportamentos proibidos, condutas inadequadas ou uso indevido da plataforma.<br />
+>UNF-4 A integração com APIs externas de fornecedores de peças automotivas deve ser segura e eficiente, garantindo a atualização constante dos dados.<br />
 
 ### Privacidade
->UNF-x O aplicativo deve garantir que todas as informações pessoais dos usuários sejam coletadas e utilizadas de acordo com as leis de proteção de dados vigentes.<br />
+>UNF-4 O aplicativo deve garantir que todas as informações pessoais dos usuários sejam coletadas e utilizadas de acordo com as leis de proteção de dados vigentes.<br />
+>UNF-x O site deve estar em conformidade com as regulamentações locais e internacionais relacionadas a comércio eletrônico, proteção ao consumidor e direitos digitais.<br />
+
 
 ### Desempenho
 >UNF-x O aplicativo deve carregar a página de comparação de preços em menos de 3 segundos.<br />
@@ -84,9 +88,15 @@ usuários do site.<br />
 ### Usabilidade
 >UNF-x O site deve ter uma comunidade, onde os usuários e entusiastas do assunto podem vir a se comunicar e acabar porassim se auxiliarem.<br />
 >UNF-x O site deve ser desenvolvido de forma modular e com código limpo, facilitando a manutenção e a implementação de atualizações futuras.<br />
+>UNF-x O aplicativo deve estar em conformidade com os padrões de SEO (Search Engine Optimization) para facilitar a descoberta e indexação por motores de busca.<br />
+>UNF-x O sistema de recomendação de peças automotivas no site deve levar em consideração critérios como preço, qualidade e compatibilidade com o veículo do usuário.<br />
+>UNF-16 O aplicativo deve oferecer opções de personalização da experiência do usuário, como temas, preferências de exibição e notificações.<br />
+
 
 ### Portabilidade
 >UNF-x O site deve ser totalmente responsivo e otimizado para dispositivos móveis, garantindo uma experiência consistente e funcional em smartphones e tablets.<br />
+>UNF-x O design e layout do aplicativo devem ser responsivos, adaptando-se automaticamente a diferentes tamanhos de tela e dispositivos móveis.<br />
+
 
 ### Escalabilidade
 >UNF-x  o site deve permitir escalabilidade fácil e eficiente para lidar com um aumento no número de usuários e volume de dados.<br />
