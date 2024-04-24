@@ -19,9 +19,9 @@
 
 # REQUISITOS FUNCIONAIS
 
-|UR-X||Avaliação de usuários|
-|----||---------------------|
-|Função||Registrar as experiências do usuário|
+| UR-X | Avaliação de usuários |
+|------|-----------------------|
+| Função | Registrar as experiências do usuário |
 |Descrição|||
 |Entradas|||
 |Origem|||
