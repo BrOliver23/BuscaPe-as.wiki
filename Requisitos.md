@@ -1,4 +1,4 @@
-# Requisitos de Usuário
+# ReEQUISITOS DE USUÁRIOS
 
 ## Must have
 
@@ -19,7 +19,7 @@
 
 # REQUISITOS FUNCIONAIS
 
-| UR-X | Avaliação de usuários |
+| UQF-X | Avaliação de usuários |
 |------|-----------------------|
 | Função | Registrar as avaliações do usuário |
 |Descrição|Ao finalizar uma compra o usuário deve avaliar(0 á 5 estrelas) sua experiência com o sofware e a compra|
@@ -31,4 +31,14 @@
 |Pré-condição|Aviso de recebimento de encomenda|
 |Pós-condição|Notificação com avaliação registrada|
 |Efeitos Colaterais|Avaliações podem influenciar as futuras decisões de compra do usuário e impactar na repetução do produto e do software|
+
+# REQUISITOS NÃO FUNCIONAIS
+
+### Segurança
+>UNF-1 Todas as transações financeiras realizadas devem ser protegidas por criptografia.<br />
+
+### Privacidade
+>UNF-x O aplicativo deve garantir que todas as informações pessoais dos usuários sejam coletadas e utilizadas de acordo com as leis de proteção de dados vigentes.<br />
+
+
 
