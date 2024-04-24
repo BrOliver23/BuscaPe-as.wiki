@@ -4,19 +4,23 @@
 
 >UR-1 Como um usuário, quero uma interface fácil de usar, com instruções claras sobre como comparar as peças, para que eu possa utilizar o aplicativo sem dificuldades.<br />
 >UR-2 Como um profissional da área automotiva, quero poder acessar informações técnicas detalhadas sobre as peças, como especificações e compatibilidade, para que eu possa garantir a precisão e adequação das peças escolhidas.<br />
->UR-3 Como funcionário, eu quero facilidade Manutenibilidade do site, para maior
+>UR-3 Como funcionário, eu quero facilidade na manuntenção do site, para maior
 facilidade de cuidar do mesmo.<br />
+>UR-4 Como usuário, quero uma experiência de navegação simples, com categorias claras e uma barra de pesquisa proeminente para melhor usabilidade.<br />
+
 
 ## Should have
 
 >UR-x Como um usuário, quero ter acesso a avaliações de outros usuários sobre as peças, para que eu possa tomar decisões informadas com base na experiência de outros consumidores.<br />
->UR-x Como usuário, eu quero que seja compatível a dispositivos móveis, para
+>UR-x Como usuário, quero que seja compatível a dispositivos móveis, para
 melhores chances de acessá-lo.<br />
+>UR-x Como usuário, quero uma funcionalidade de comparação fácil de usar, permitindo que os usuários comparem várias peças lado a lado.<br />
+>UR-x Como um usuário, quero ter acesso a feedback para que possa ler as experiências dos outros usuários com as peças e os vendedores.<br />
 
 ## Could have
 
 >UR-X Como um usuário, quero receber notificações sobre promoções e descontos, para que eu possa aproveitar oportunidades vantajosas no momento certo.<br />
->UR-x Como usuário, eu quero Confiabilidade do site, para maior segurança.<br />
+>UR-x Como usuário, eu quero segurança do site, para me sentir confiante ao usá-lo.<br />
 
 ## Would have
 
@@ -73,6 +77,10 @@ usuários do site.<br />
 
 ### Portabilidade
 >UNF-x O site deve ser totalmente responsivo e otimizado para dispositivos móveis, garantindo uma experiência consistente e funcional em smartphones e tablets.<br />
+
+### Escalabilidade
+>UNF-x  o site deve permitir escalabilidade fácil e eficiente para lidar com um aumento no número de usuários e volume de dados.<br />
+
 
 
 # Matriz de Rastreabilidade
