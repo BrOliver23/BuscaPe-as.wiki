@@ -1,4 +1,4 @@
-# ReEQUISITOS DE USUÁRIOS
+# REQUISITOS DE USUÁRIOS
 
 ## Must have
 
