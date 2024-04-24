@@ -16,6 +16,10 @@ facilidade de cuidar do mesmo.<br />
 melhores chances de acessá-lo.<br />
 >UR-x Como usuário, quero uma funcionalidade de comparação fácil de usar, permitindo que os usuários comparem várias peças lado a lado.<br />
 >UR-x Como um usuário, quero ter acesso a feedback para que possa ler as experiências dos outros usuários com as peças e os vendedores.<br />
+>UR-x Como usuário, quero poder filtrar os resultados por marca, modelo e ano do veículo para melhor uso do tempo.<br />
+>UR-x Como usuário, quero ter a opção de escolher entre diferentes métodos de pagamento para melhor gerenciamento de financias.<br />
+
+
 
 ## Could have
 
@@ -27,6 +31,8 @@ melhores chances de acessá-lo.<br />
 >UR-X Como um usuário, quero receber atualizações relevantes sobre as peças que estou comparando, para que eu possa aprender sobre o assunto de forma clara.
 >UR-4 Como usuário, eu quero uma comunidade, para ter melhor interação sobre
 usuários do site.<br />
+>UR-X Como cliente frequente, desejo acumular pontos ou descontos especiais para compras futuras no aplicativo.<br />
+
 
 # REQUISITOS FUNCIONAIS
 
