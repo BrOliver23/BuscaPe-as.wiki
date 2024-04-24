@@ -21,14 +21,14 @@
 
 | UR-X | Avaliação de usuários |
 |------|-----------------------|
-| Função | Registrar as experiências do usuário |
-|Descrição|||
-|Entradas|||
-|Origem|||
-|Saídas|||
-|Destino|||
-|Ação|||
-|Pré-condição|||
-|Pós-condição|||
-|Efeitos Colaterais|||
+| Função | Registrar as avaliações do usuário |
+|Descrição|Ao finalizar uma compra o usuário deve avaliar(0 á 5 estrelas) sua experiência com o sofware e a compra|
+|Entradas|Avaliação do serviço do sofware, avaliação da peça recebida e avaliação da entrega|
+|Origem|site|
+|Saídas|identificação do equipamento, avaliação do software, equipamento e entrega|
+|Destino|Área destinada a avaliação da peça solicitada|
+|Ação|O usuário recebe a sua peça e confirma o seu recebimento, entrando na seção avaliações e a registrando|
+|Pré-condição|Aviso de recebimento de encomenda|
+|Pós-condição|Notificação com avaliação registrada|
+|Efeitos Colaterais|Avaliações podem influenciar as futuras decisões de compra do usuário e impactar na repetução do produto e do software|
 
