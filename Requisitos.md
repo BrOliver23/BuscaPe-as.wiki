@@ -82,14 +82,14 @@ usuários do site.<br />
 | UQF-4 | Fazer compras no site |
 |------|-----------------------|
 | Função | Comprar item |
-|Descrição|O cliente deverá realizar a pesquisa na aba pesquisar no site, digitar a peça desejada, apertar na lupa ou apertar enter no seu teclado|
-|Entradas|Nome da peça|
-|Origem|Usuário (Através de prestadores de serviços)|
-|Saídas|informações sobre as peças pesquisada, como marcas comparativas, valores, revendedores e informaçoes técnicas|
-|Destino|conta do usuário|
-|Ação|O Cliente realizará pesquisas no site|
-|Pré-condição|Colocar informações e clicar na lupa ou na tecla enter|
-|Pós-condição|Ter o nome da peça|
+|Descrição|O cliente deve selecionar a peça e adicionar no carrinho |
+|Entradas|Identificação do cliente, identificação da marca, modelo e ano do carro|
+|Origem|Registro de dados do cliente e do carro|
+|Saídas|Informações da peça para o cliente|
+|Destino|Base de dados de peças|
+|Ação|O cliente deve comprar a peça|
+|Pré-condição|Colocar endereço de entrega e informações para pagamento|
+|Pós-condição|Ter suas informações salvas no site|
 |Efeitos Colaterais|Nenhum|
 
 
