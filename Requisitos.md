@@ -92,6 +92,19 @@ usuários do site.<br />
 |Pós-condição|Ter suas informações salvas no site|
 |Efeitos Colaterais|Nenhum|
 
+| UQF-5 | Notificações de promoções |
+|------|-----------------------|
+| Função | Alertar promoções |
+|Descrição| Mandar notificações de promoção ao usuário|
+|Entradas| Enviar notificações para o usuário pelo site|
+|Origem| site|
+|Saídas| identificação da promoção e envio|
+|Destino| Barra de notificação do usuário|
+|Ação| O usuário recebe a notificação|
+|Pré-condição| Aviso sobre a promoção|
+|Pós-condição| Usuário ver a notificação|
+|Efeitos Colaterais| Nenhum|
+
 
 # REQUISITOS NÃO FUNCIONAIS
 
