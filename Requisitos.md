@@ -2,18 +2,16 @@
 
 ## Must have
 
->UR-1 Como um usuário, quero uma interface fácil de usar, com instruções claras sobre como comparar as peças, para que eu possa utilizar o aplicativo sem dificuldades.<br />
+>UR-1 Como um usuário, quero uma interface com instruções claras sobre como comparar as peças, para que eu possa utilizar o aplicativo sem dificuldades.<br />
 >UR-2 Como um profissional da área automotiva, quero poder acessar informações técnicas detalhadas sobre as peças, como especificações e compatibilidade, para que eu possa garantir a precisão e adequação das peças escolhidas.<br />
->UR-3 Como funcionário, eu quero facilidade na manuntenção do site, para maior
-facilidade de cuidar do mesmo.<br />
+>UR-3 Como funcionário, eu quero facilidade na manuntenção do site, para maior facilidade de cuidar do mesmo.<br />
 >UR-4 Como usuário, quero uma experiência de navegação simples, com categorias claras e uma barra de pesquisa proeminente para melhor usabilidade.<br />
 
 
 ## Should have
 
 >UR-5 Como um usuário, quero ter acesso a avaliações de outros usuários sobre as peças, para que eu possa tomar decisões informadas com base na experiência de outros consumidores.<br />
->UR-6 Como usuário, quero que seja compatível a dispositivos móveis, para
-melhores chances de acessá-lo.<br />
+>UR-6 Como usuário, quero que seja compatível a dispositivos móveis, para melhores chances de acessá-lo.<br />
 >UR-7 Como usuário, quero uma funcionalidade de comparação fácil de usar, permitindo que os usuários comparem várias peças lado a lado.<br />
 >UR-8 Como um usuário, quero ter acesso a feedback para que possa ler as experiências dos outros usuários com as peças e os vendedores.<br />
 >UR-9 Como usuário, quero poder filtrar os resultados por marca, modelo e ano do veículo para melhor uso do tempo.<br />
@@ -43,7 +41,7 @@ usuários do site.<br />
 | UQF-1 | Avaliação de usuários |
 |------|-----------------------|
 | Função | Registrar as avaliações do usuário |
-|Descrição|Ao finalizar uma compra o usuário deve avaliar(0 á 5 estrelas) sua experiência com o sofware e a compra|
+|Descrição|Ao finalizar uma compra o usuário deve avaliar(0 á 5 estrelas) sua experiência com o sofware, a compra e como foi a entrega da peça comprada|
 |Entradas|Avaliação do serviço do sofware, avaliação da peça recebida e avaliação da entrega|
 |Origem|site|
 |Saídas|identificação do equipamento, avaliação do software, equipamento e entrega|
@@ -51,10 +49,24 @@ usuários do site.<br />
 |Ação|O usuário recebe a sua peça e confirma o seu recebimento, entrando na seção avaliações e a registrando|
 |Pré-condição|Aviso de recebimento de encomenda|
 |Pós-condição|Notificação com avaliação registrada|
-|Efeitos Colaterais|Avaliações podem influenciar as futuras decisões de compra do usuário e impactar na repetução do produto e do software|
+|Efeitos Colaterais|Avaliações negativas podem influenciar as futuras decisões de compra do usuário e impactar na repetução do produto e do software|
 
 
 | UQF-2 | Cadastro para conta |
+|------|-----------------------|
+| Função | Cadastro de conta do site|
+|Descrição|O cliente deverá realizar cadastro no site para melhor perfomance|
+|Entradas|Identificação do cliente, identificação da marca, modelo e ano do carro|
+|Origem|Registro de dados do cliente e do carro|
+|Saídas|Registro das necessidades do cliente|
+|Destino|Registro geral de conta do usuário|
+|Ação|O Cliente colocará suas informações no site|
+|Pré-condição|Colocar informações e clicar em salvar|
+|Pós-condição|Ter suas informações salvas no site|
+|Efeitos Colaterais|Nenhum|
+
+
+| UQF-3 |  |
 |------|-----------------------|
 | Função | Cadastro de conta do site|
 |Descrição|Ocliente deverá realizar cadastro no site para melhor perfomance|
