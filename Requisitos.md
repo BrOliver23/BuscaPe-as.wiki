@@ -66,17 +66,17 @@ usuários do site.<br />
 |Efeitos Colaterais|Nenhum|
 
 
-| UQF-3 |  |
+| UQF-3 | Pesquisar |
 |------|-----------------------|
-| Função | Cadastro de conta do site|
-|Descrição|Ocliente deverá realizar cadastro no site para melhor perfomance|
-|Entradas|Identificação do cliente, identificação da marca, modelo e ano do carro|
-|Origem|Registro de dados do cliente e do carro|
-|Saídas|Registro das necessidades do cliente|
-|Destino|Registro geral de conta do usuário|
-|Ação|O Cliente colocará suas informações no site|
-|Pré-condição|Colocar informações e clicar em salvar|
-|Pós-condição|Ter suas informações salvas no site|
+| Função | Pesquisar para saber sobre a peça desejada|
+|Descrição|O cliente deverá realizar a pesquisa na aba pesquisar no site, digitar a peça desejada, apertar na lupa ou apertar enter no seu teclado|
+|Entradas|Nome da peça|
+|Origem|Usuário (Através de prestadores de serviços)|
+|Saídas|informações sobre as peças pesquisada, como marcas comparativas, valores, revendedores e informaçoes técnicas|
+|Destino|conta do usuário|
+|Ação|O Cliente realizará pesquisas no site|
+|Pré-condição|Colocar informações e clicar na lupa ou na tecla enter|
+|Pós-condição|Ter o nome da peça|
 |Efeitos Colaterais|Nenhum|
 
 
