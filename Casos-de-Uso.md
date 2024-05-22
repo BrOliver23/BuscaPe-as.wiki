@@ -2,40 +2,41 @@
 
 
 
+![Diagrama sem nome drawio](https://github.com/BrOliver23/BuscaPe-as/assets/159495601/9f71c419-ad32-4e26-8106-7ceeb92d3208)
 
 
 
-## Caso de uso: UC01 - Criar uma conta
+## Caso de uso: UC0 - Pesquisar para saber sobre a peça desejada
 | Campo| Descrição |
 |------|-----------------------|
-| Requisitos Relacionados |  |
-|Descrição Detalhada|  |
-|Pré-Condições| |
-|Pós-Condição de Sucesso| |
-|Pós-Condição de Falha| |
-|Atores Principais||
-|Atores Secundários| |
-|Gatilho| |
-|Casos Incluídos| |
+| Requisitos Relacionados | UR-2 Como um Usuário, quero poder acessar informações técnicas detalhadas sobre as peças, como especificações e compatibilidade, para que eu possa garantir a precisão e adequação das peças escolhidas. |
+|Descrição Detalhada| O cliente realiza uma pesquisa na aba de pesquisa do site para obter informações detalhadas sobre uma peça específica. |
+|Pré-Condições|  O cliente deve inserir informações na barra de pesquisa e pressionar a lupa ou a tecla “Enter”.|
+|Pós-Condição de Sucesso| O cliente obtém informações relevantes sobre a peça pesquisada.|
+|Pós-Condição de Falha| Caso a pesquisa não retorne resultados, o cliente não terá informações sobre a peça.|
+|Atores Principais| Cliente|
+|Atores Secundários| Nenhum|
+|Gatilho| O cliente inicia a pesquisa na aba de pesquisa.|
+|Casos Incluídos| UC05 - Informações técnicas da peça|
 
 ### Fluxo Principal
 
 | Passo| Ação |
 |------|-----------------------|
-| 1|  |
-| 2|  |
-| 3|  |
-| 4|  |
-| 5|  |
-| 6|  |
+| 1|  O cliente acessa a aba de pesquisa no site.|
+| 2|  O cliente digita o nome da peça desejada na barra de pesquisa.|
+| 3|  O cliente pressiona a lupa ou a tecla “Enter” para iniciar a pesquisa.|
+| 4|  O sistema processa a pesquisa e exibe os resultados relevantes relacionados à peça.|
+| 5|  O cliente analisa as informações exibidas, incluindo marcas comparativas, valores, revendedores e detalhes técnicos.|
+| 6|  O cliente obtém as informações necessárias sobre a peça pesquisada.|
 
 ### Fluxos Alternativos
 
 | Passo| Ação |
 |------|-----------------------|
-| 1|  |
-| 2|  |
-
+| 1|  Se a pesquisa não retornar resultados, o cliente recebe uma mensagem informando que a peça não foi encontrada.|
+| 2|  O cliente pode refinar a pesquisa ou tentar novamente com termos diferentes.|
+| 3|  Caso o sistema apresente erros durante a pesquisa, o cliente pode tentar novamente mais tarde.|
 
 
 
