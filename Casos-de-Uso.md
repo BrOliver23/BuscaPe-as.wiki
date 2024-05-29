@@ -34,9 +34,9 @@
 
 | Passo| Ação |
 |------|-----------------------|
-| 1|  Se a pesquisa não retornar resultados, o cliente recebe uma mensagem informando que a peça não foi encontrada.|
-| 2|  O usuário pode refinar a pesquisa ou tentar novamente com termos diferentes.|
-| 3|  Caso o sistema apresente erros durante a pesquisa, o cliente pode tentar novamente mais tarde.|
+| 4.1|  Se a pesquisa não retornar resultados, o cliente recebe uma mensagem informando que a peça não foi encontrada.|
+| 4.2|  O usuário pode refinar a pesquisa ou tentar novamente com termos diferentes.|
+| 4.3|  Caso o sistema apresente erros durante a pesquisa, o cliente pode tentar novamente mais tarde.|
 
 
 ## Caso de uso: UC03 - Comparação de Peças
@@ -67,9 +67,9 @@
 
 | Passo| Ação |
 |------|-----------------------|
-| 1|  Se o usuário não selecionar nenhuma peça para comparação, o sistema exibe uma mensagem informando que nenhuma peça foi escolhida.|
-| 2| O usuário pode adicionar ou remover peças da comparação durante o processo.|
-| 3|   Caso ocorram erros técnicos durante a comparação, o usuário pode tentar novamente mais tarde.|
+| 2.1|  Se o usuário não selecionar nenhuma peça para comparação, o sistema exibe uma mensagem informando que nenhuma peça foi escolhida.|
+| 2.2|  O usuário pode adicionar ou remover peças da comparação durante o processo.|
+| 2.3|  Caso ocorram erros técnicos durante a comparação, o usuário pode tentar novamente mais tarde.|
 
 ## Caso de uso: UC06 - Realizar compras
 | Campo| Descrição |
@@ -99,8 +99,8 @@
 
 | Passo| Ação |
 |------|-----------------------|
-| 1|  Se o cliente não estiver logado, o sistema solicita que ele faça login antes de adicionar a peça ao carrinho.|
-| 2| Caso ocorram erros técnicos durante a operação, o cliente pode tentar novamente mais tarde.|
+| 1.1| Se o cliente não estiver logado, o sistema solicita que ele faça login antes de adicionar a peça ao carrinho.|
+| 5.1| Caso ocorram erros técnicos durante a operação, o cliente pode tentar novamente mais tarde.|
 
 
 
@@ -132,7 +132,7 @@
 
 | Passo| Ação |
 |------|-----------------------|
-| 1|  Se o usuário não estiver registrado ou não tiver concordado em receber notificações, o sistema não enviará a promoção.|
-| 2| Caso ocorram erros técnicos durante o envio da notificação, o sistema pode tentar novamente ou registrar o erro para análise posterior.|
+|3.1| Se o usuário não estiver registrado ou não tiver concordado em receber notificações, o sistema não enviará a promoção.|
+|3.2| Caso ocorram erros técnicos durante o envio da notificação, o sistema pode tentar novamente ou registrar o erro para análise posterior.|
 
 
