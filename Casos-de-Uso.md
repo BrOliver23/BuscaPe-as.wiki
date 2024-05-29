@@ -2,7 +2,7 @@
 
 
 
-![Diagrama sem nome drawio](https://github.com/BrOliver23/BuscaPe-as/assets/159495601/9f71c419-ad32-4e26-8106-7ceeb92d3208)
+![image](https://github.com/BrOliver23/BuscaPe-as/assets/159495601/eaf3bfad-6e6a-4e17-8a58-c3a169a1fbc1)
 
 
 
@@ -14,8 +14,8 @@
 |Pré-Condições|  O usuário deve inserir informações na barra de pesquisa e pressionar a lupa ou a tecla “Enter”.|
 |Pós-Condição de Sucesso| O usuário obtém informações relevantes sobre a peça pesquisada.|
 |Pós-Condição de Falha| Caso a pesquisa não retorne resultados, o cliente não terá informações sobre a peça.|
-|Atores Principais| usuário|
-|Atores Secundários| Nenhum|
+|Atores Principais| usuário, Profissional|
+|Atores Secundários| Lojas parceiras|
 |Gatilho| O usuário inicia a pesquisa na aba de pesquisa.|
 |Casos Incluídos| UC05 - Informações técnicas da peça, UC03 - Comparação de peças|
 
@@ -47,8 +47,8 @@
 |Pré-Condições|  O usuário deve estar logado no sistema e ter acesso à funcionalidade de pesquisa.|
 |Pós-Condição de Sucesso| O usuário visualiza uma comparação detalhada entre as peças selecionadas.|
 |Pós-Condição de Falha| Se não houver peças selecionadas para comparação, o usuário não verá resultados..|
-|Atores Principais| Usuário|
-|Atores Secundários| Nenhum|
+|Atores Principais| usuário, Profissional|
+|Atores Secundários| Lojas parceiras|
 |Gatilho| O usuário inicia a funcionalidade de comparação.|
 |Casos Incluídos| UC02 - Pesquisar sobre a peça desejada|
 
@@ -79,8 +79,8 @@
 |Pré-Condições| O cliente deve estar logado no sistema e ter realizado uma pesquisa ou navegação para encontrar a peça desejada.|
 |Pós-Condição de Sucesso| A peça é adicionada ao carrinho e a compra é concluída com sucesso.|
 |Pós-Condição de Falha| Se ocorrerem erros técnicos durante a operação, a peça não será adicionada ao carrinho ou a compra não será finalizada.|
-|Atores Principais| Usuário|
-|Atores Secundários| Nenhum|
+|Atores Principais| usuário, Profissional|
+|Atores Secundários| Lojas parceiras|
 |Gatilho| O usuário seleciona a opção para adicionar a peça ao carrinho e finalizar a compra|
 |Casos Incluídos| Nenhum|
 
@@ -112,7 +112,7 @@
 |Pré-Condições| O usuário deve estar registrado no sistema e ter concordado em receber notificações.|
 |Pós-Condição de Sucesso| O usuário recebe a notificação de promoção.|
 |Pós-Condição de Falha| Se ocorrerem erros técnicos durante o envio da notificação, o usuário não receberá a promoção.|
-|Atores Principais| Site|
+|Atores Principais| usuário, Profissional|
 |Atores Secundários| Nenhum|
 |Gatilho| O sistema detecta uma promoção válida.|
 |Casos Incluídos| Nenhum|
